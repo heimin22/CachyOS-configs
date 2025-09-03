@@ -1,0 +1,15 @@
+# ignore the following sensitive files
+*.key
+*.pem
+*.enc
+*.gpg
+*.secret
+*.env
+*.kube/config
+.ssh/
+.gnupg/
+
+# ignore the following temporary files
+*.swp
+*.bak
+*.tmp
